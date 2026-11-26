@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Maxiushka vs Huggy-Wuggy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="gameCanvas" width="1100" height="600"></canvas>
+
+    <!-- Joystick (touch screens only) -->
+    <div id="joystick-zone">
+        <div id="joystick-base">
+            <div id="joystick-knob"></div>
+        </div>
+    </div>
+
+    <!-- Z button (touch screens only) -->
+    <button id="z" type="button">Z</button>
+
+    <!-- Shown on phones held upright -->
+    <div id="rotate-hint">Please rotate your phone<br>to landscape</div>
+
+    <script src="game.js"></script>
+</body>
+</html>
